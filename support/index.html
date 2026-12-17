@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hestia — Support</title>
+<style>
+  :root { color-scheme: light dark; --ink:#16181f; --muted:#5d6070; --bg:#f6f1ea; --accent:#ff6b4b; --line:#e4ddd3; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f4eee6; --muted:#a9a7ad; --bg:#16181f; --line:#2a2d38; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
+  nav { display:flex; gap:12px; margin-bottom:40px; }
+  nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+  h1 { font-size:34px; line-height:1.2; margin:0 0 6px; letter-spacing:-0.01em; }
+  h2 { font-size:20px; margin:32px 0 8px; }
+  .date { color:var(--muted); margin:0 0 28px; }
+  .lead { font-size:19px; }
+  ul { padding-left:22px; }
+  li { margin:6px 0; }
+  section + section { margin-top:72px; padding-top:48px; border-top:1px solid var(--line); }
+  a { color:var(--accent); }
+  details { border-bottom:1px solid var(--line); padding:14px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { margin:10px 0 0; color:var(--ink); }
+  .box { background:rgba(255,107,75,.08); border:1px solid rgba(255,107,75,.35); border-radius:14px; padding:18px 20px; margin:24px 0; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="#en">English</a> · <a href="#es">Español</a></nav>
+
+  <section id="en" lang="en">
+    <h1>Hestia Support</h1>
+    <p class="lead">Hestia is the alarm clock that reads your calendar. Need help or found a problem? Here's how to reach me, plus answers to common questions.</p>
+    <div class="box"><strong>Contact</strong><br>Open an issue at <a href="https://github.com/olilucabe/hestia-privacy/issues/new">github.com/olilucabe/hestia-privacy/issues</a> describing what happened, your iPhone model and iOS version. Issues are public, so please don't include personal information.</div>
+    <h2>Frequently asked questions</h2>
+<details><summary>My alarm didn't ring.</summary><p>Make sure Hestia is allowed to schedule alarms: open the Settings app › Apps › Hestia and check that Alarms is on. Then open Hestia and pull down on the main screen to refresh. Alarms from Hestia ring like the Clock app, even on silent or with a Focus on.</p></details>
+<details><summary>Hestia doesn't see my calendar event.</summary><p>Check three things in Hestia › Settings: the event type (Remote, Holiday, Night…) is on; the event title contains one of its keywords (you can edit them); and the calendar the event is in is selected. Also check that Hestia has calendar access in the Settings app › Apps › Hestia › Calendars.</p></details>
+<details><summary>Which calendars work?</summary><p>Any calendar on your iPhone: iCloud, Google, Outlook, Exchange and others. If a calendar doesn't show up, add the account in the Settings app › Apps › Calendar › Calendar Accounts.</p></details>
+<details><summary>How do I change the alarm for one day only?</summary><p>Tap that day in the list or the calendar view and choose a different time, or no alarm. Other days aren't affected.</p></details>
+<details><summary>Do I have to open the app every day?</summary><p>No. Hestia schedules alarms for the coming days (14 by default; you can change it in Settings) and updates them when your calendar changes. Opening the app now and then keeps the schedule up to date.</p></details>
+<details><summary>How do I add the widget?</summary><p>Touch and hold the Home Screen or Lock Screen, tap Edit › Add Widget, and choose Hestia.</p></details>
+<details><summary>Does Hestia send my data anywhere?</summary><p>No. Your events are read only on your device and the app makes no internet connections. See the privacy policy below.</p></details>
+    <p style="margin-top:32px"><a href="../">Privacy Policy</a></p>
+  </section>
+
+  <section id="es" lang="es">
+    <h1>Soporte de Hestia</h1>
+    <p class="lead">Hestia es el despertador que lee tu calendario. ¿Necesitas ayuda o has encontrado un problema? Aquí tienes cómo contactarme y respuestas a las dudas más comunes.</p>
+    <div class="box"><strong>Contacto</strong><br>Abre una incidencia en <a href="https://github.com/olilucabe/hestia-privacy/issues/new">github.com/olilucabe/hestia-privacy/issues</a> contando qué ha pasado, tu modelo de iPhone y la versión de iOS. Las incidencias son públicas, así que no incluyas datos personales.</div>
+    <h2>Preguntas frecuentes</h2>
+<details><summary>Mi alarma no ha sonado.</summary><p>Comprueba que Hestia puede programar alarmas: abre la app Ajustes › Apps › Hestia y revisa que Alarmas esté activado. Después abre Hestia y desliza hacia abajo en la pantalla principal para actualizar. Las alarmas de Hestia suenan como las del Reloj, aunque estés en silencio o con un Foco activo.</p></details>
+<details><summary>Hestia no detecta un evento de mi calendario.</summary><p>Revisa tres cosas en Hestia › Ajustes: que el tipo de evento (Teletrabajo, Festivo, Noche…) esté activado; que el título del evento contenga una de sus palabras clave (puedes editarlas); y que el calendario del evento esté seleccionado. Revisa también que Hestia tenga acceso en la app Ajustes › Apps › Hestia › Calendarios.</p></details>
+<details><summary>¿Qué calendarios funcionan?</summary><p>Cualquier calendario de tu iPhone: iCloud, Google, Outlook, Exchange y otros. Si no aparece un calendario, añade la cuenta en la app Ajustes › Apps › Calendario › Cuentas de calendario.</p></details>
+<details><summary>¿Cómo cambio la alarma de un solo día?</summary><p>Toca ese día en la lista o en el calendario y elige otra hora, o sin alarma. Los demás días no cambian.</p></details>
+<details><summary>¿Tengo que abrir la app cada día?</summary><p>No. Hestia programa las alarmas de los próximos días (14 por defecto; puedes cambiarlo en Ajustes) y las actualiza cuando cambia tu calendario. Abrir la app de vez en cuando mantiene todo al día.</p></details>
+<details><summary>¿Cómo añado el widget?</summary><p>Mantén pulsada la pantalla de inicio o la pantalla de bloqueo, toca Editar › Añadir widget y elige Hestia.</p></details>
+<details><summary>¿Hestia envía mis datos a algún sitio?</summary><p>No. Tus eventos se leen solo en tu dispositivo y la app no se conecta a internet. Consulta la política de privacidad más abajo.</p></details>
+    <p style="margin-top:32px"><a href="../">Política de privacidad</a></p>
+  </section>
+</main>
+</body>
+</html>
